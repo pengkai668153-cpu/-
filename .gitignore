@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.json
+!requirements.txt
+检测报告存档/
+reports/
+*.csv
+*.xlsx
+*.docx
+*.exe
+.DS_Store
+Thumbs.db
